@@ -121,23 +121,6 @@ Contributor to **AnkiDroid**, the open-source Android flashcard app used by mill
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AviK0928&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=0f0c29" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AviK0928&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0f0c29" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=AviK0928&theme=tokyonight&hide_border=true&background=0f0c29" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AviK0928&theme=tokyo-night&hide_border=true&bg_color=0f0c29&color=24c6dc&line=7c3aed&point=ffffff&area=true" />
-</p>
-
----
-
 ## 🐍 Watch the snake eat my contributions
 
 <p align="center">
