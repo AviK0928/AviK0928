@@ -30,7 +30,7 @@ public class AvirajKhanchi extends Engineer {
 
     String   location   = "India 🇮🇳";
     String   education  = "B.Tech, Electronics & Communication — NSUT (2026), CGPA 8.21";
-    String[] experience = { "SDE Intern @ Rivigo", "Open Source Contributor @ AnkiDroid" };
+    String[] experience = { "SDE Intern @ Rivigo" };
     String[] certified  = { "AWS Certified Cloud Practitioner ☁️" };
 
     String[] dailyDrivers = { "Java", "Spring Boot", "PostgreSQL", "REST APIs" };
