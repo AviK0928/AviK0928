@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/AviK0928">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=24C6DC&center=true&vCenter=true&width=720&lines=Hey+there!+I'm+Aviraj+%F0%9F%91%8B;Java+%2B+Spring+Boot+backend+engineer+%E2%98%95;I+built+a+Redis+clone+in+Go+%E2%9A%A1;Event-driven+microservices+with+Kafka+%F0%9F%93%A8;AnkiDroid+open+source+contributor+%F0%9F%A7%A0;Probably+writing+Java+without+semicolons+(Kotlin)+%3A)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=24C6DC&center=true&vCenter=true&width=720&lines=Hey+there!+I'm+Aviraj+%F0%9F%91%8B;Java+%2B+Spring+Boot+backend+engineer+%E2%98%95;I+built+a+Redis+clone+in+Go+%E2%9A%A1;Event-driven+microservices+with+Kafka+%F0%9F%93%A8;Probably+writing+Java+without+semicolons+(Kotlin)+%3A)" alt="Typing SVG" />
   </a>
 </p>
 
